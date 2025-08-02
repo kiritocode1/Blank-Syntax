@@ -1,0 +1,42 @@
+{
+	"name": "@blank-utils/syntax-highlighter",
+	"version": "0.1.1",
+	"description": "CSS font-palette syntax highlighter component",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": "./dist/index.js",
+			"require": "./dist/index.js",
+			"types": "./dist/index.d.ts"
+		},
+		"./styles": "./dist/components/Syntax-Highlighter.module.css"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsc && cp src/components/Syntax-Highlighter.module.css dist/components/",
+		"dev": "tsc --watch",
+		"clean": "rm -rf dist",
+		"prepublishOnly": "pnpm build"
+	},
+	"peerDependencies": {
+		"react": "^18.0.0",
+		"react-dom": "^18.0.0"
+	},
+	"devDependencies": {
+		"@types/react": "^18.3.23",
+		"@types/react-dom": "^18.3.7",
+		"typescript": "^5.9.2"
+	},
+	"keywords": [
+		"react",
+		"syntax-highlighter",
+		"font-palette",
+		"css",
+		"component"
+	],
+	"author": "BLANK-SYNTAX",
+	"license": "MIT"
+}

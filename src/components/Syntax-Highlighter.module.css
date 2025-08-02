@@ -1,0 +1,21 @@
+@font-face {
+	font-family: "Syntax Highlighter";
+	src: url("../fonts/syntax-highliter.woff2") format("woff2");
+	font-display: swap;
+}
+
+.container {
+	font-family: "Syntax Highlighter", "Fira Code", "Consolas", monospace;
+	font-palette: --syntaxPalette;
+	background: #1e1e1e;
+	color: #d4d4d4;
+	padding: 1rem;
+	border-radius: 0.5rem;
+	overflow-x: auto;
+	line-height: 1.5;
+}
+
+.code {
+	margin: 0;
+	white-space: pre-wrap;
+}
